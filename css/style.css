@@ -1,0 +1,313 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+li,
+a {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.The_Desk {
+    width: 100%;
+    height: 505px;
+    background: url(../img/Frame\ \(17\).png)no-repeat center/cover;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    margin-bottom: 60px;
+}
+
+.The_Desk h1 {
+    margin-bottom: 12px;
+}
+
+.The_Desk p {
+    margin-bottom: 12px;
+}
+
+.The_Desk a {
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.The_Desk1 {
+    text-align: center;
+    margin-bottom: 80px;
+    color: #000;
+}
+
+.The_Desk1 h1 {
+    font-size: 43px;
+    margin-bottom: 23px;
+}
+
+.The_Desk1 p {
+    font-size: 14px;
+    margin-bottom: 26px;
+    color: #A0A0A0;
+}
+
+
+.The_Desk1 a {
+    color: #000;
+    font-size: 13px;
+}
+
+.container .row .col-lg-6 h1 {
+    font-size: 27px;
+    margin-bottom: 23px;
+    color: #000;
+}
+
+.iii{
+    text-align: center;
+}
+
+.iii h1{
+    font-size: 17px;
+    color: #000;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.iii a{
+    font-size: 15px;
+    color: #000;
+}
+
+.t {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin: auto;
+    flex-direction: column;
+    padding-top: 120px;
+
+}
+
+.t h1 {
+    font-size: 33px;
+    color: #000;
+    font-weight: 400;
+}
+
+.t p {
+    color: #A0A0A0;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.kfc {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin: auto;
+    flex-direction: column;
+}
+
+
+.kfc h1 {
+    font-size: 60px;
+}
+
+.hui {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    flex-direction: column-reverse;
+}
+
+.The_Desk1 {
+    width: 100%;
+    height: 505px;
+    background: url(../img/Rectangle\ \(1\).jpg)no-repeat center/cover;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    margin-bottom: 60px;
+    margin-top: 100px;
+}
+
+.The_Desk1 h1 {
+    margin-bottom: 12px;
+
+}
+
+.The_Desk1 p {
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.The_Desk1 a {
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.y{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.y p{
+    max-width: 777px;
+    font-size: 16px;
+    color: #A0A0A0;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+.y a{
+    font-size: 16px;
+    color: #000;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+
+.t img{
+    margin-top: 60px;
+}
+
+.t p{
+    max-width: 789px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+
+
+
+.The_Desk123 {
+    width: 70%;
+    height: 505px;
+    background: #9AA8B1;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    margin-bottom: 30px;
+    margin-top: 80px;
+    margin: auto;
+}
+
+.The_Desk123 h1 {
+    margin-bottom: 12px;
+}
+
+.The_Desk123 p {
+    margin-bottom: 12px;
+}
+
+.The_Desk123 a {
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.t123 {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin: auto;
+    flex-direction: column;
+    margin-bottom: 60px;
+}
+
+.t123 h1 {
+    font-size: 33px;
+    color: #000;
+    font-weight: 400;
+}
+
+.t123 p {
+    color: #A0A0A0;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.The_Desk123 img{
+    margin-bottom: 15px;
+}
+
+footer{
+    background: #F9F9F9;
+    margin-top: 30px;
+}
+
+.yfgvb{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.yfgvb ul{
+    width: 450px;    
+}
+
+.yfgvb ul li a{
+    font-size: 23px;
+    color: #000000;
+    margin-bottom: 15px;
+}
+
+.box777{
+    border-bottom: 1px solid #000;
+    height: 200px;
+}
+
+.yfgvb2{
+    justify-content: flex-end;
+    align-items: flex-start;
+    display: flex;
+}
+
+.yfgvb2 a{
+    padding: 10px 25px;
+    text-align: center;
+    background: #000;
+    color: #fff;
+}
+
+footer .row{
+    padding-bottom: 65px;
+}
+
+.mnujnm{
+    justify-content: flex-end;
+    display: flex;
+}
+
+.mnujnm ul{
+    width: 55%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.mnujnm ul li a{
+    font-size: 13px;
+    color: #000000;
+}
